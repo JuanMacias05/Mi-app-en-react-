@@ -35,6 +35,7 @@ const en = {
     demo: "Demo",
     code: "Code",
     tests: "Tests",
+    report: "Test report",
     of: "for",
     internalProject: "Internal project, private code",
     noPublicLinks: "No public links yet",
@@ -266,6 +267,26 @@ const en = {
         ],
         outro: "Next step: agree with the team on a fix for runs that hit the time limit.",
       },
+    },
+    bzrs: {
+      title: "BZRS Monterrey",
+      subtitle: "A second-hand clothing marketplace for Monterrey's bazaars, with its own test suite and a production smoke run on every deploy.",
+      context: "Personal",
+      problem: "A marketplace with deposit payments, time-limited holds and home pickup has many ways to break, and a production bug lands on the shopper, not the developer.",
+      solution: {
+        intro: "I built it with Next.js and Supabase, and test it in several layers:",
+        items: [
+          "200+ unit tests with Vitest, and database tests with pgTAP for the Postgres rules.",
+          "48 end-to-end tests with Playwright and TypeScript against a local Supabase, run in GitHub Actions on every push.",
+          "A read-only production smoke suite that runs by itself after every Vercel deploy: home, detail page, sorting, pagination, filters, search, login and legal pages.",
+          "A guard that blocks any request that would write (POST, PATCH, DELETE) and fails on any JavaScript error, so the smoke never touches real data.",
+          "The Playwright report is published to GitHub Pages even when tests fail, with a screenshot and trace for every failure.",
+        ],
+      },
+      result: [
+        "The first smoke run caught a real production bug: an out-of-range page showed \"catalog unavailable\". I fixed it with a unit test and an E2E test that reproduce it.",
+        "Every deploy leaves a public report anyone can open.",
+      ],
     },
     portfolio: {
       title: "React portfolio",

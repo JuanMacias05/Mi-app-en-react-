@@ -35,6 +35,7 @@ const es = {
     demo: "Demo",
     code: "Código",
     tests: "Pruebas",
+    report: "Reporte de pruebas",
     of: "de",
     internalProject: "Proyecto interno, código privado",
     noPublicLinks: "Sin enlaces públicos por ahora",
@@ -267,6 +268,26 @@ const es = {
         ],
         outro: "Siguiente paso: definir con el equipo la solución para las corridas que alcanzan el tiempo límite.",
       },
+    },
+    bzrs: {
+      title: "BZRS Monterrey",
+      subtitle: "Marketplace de ropa de segunda mano para bazares de Monterrey, con su propia suite de pruebas y un smoke contra producción en cada deploy.",
+      context: "Personal",
+      problem: "Un marketplace con pagos por depósito, apartados con tiempo límite y recolección a domicilio tiene muchas formas de romperse, y un error en producción se lo lleva la compradora, no el desarrollador.",
+      solution: {
+        intro: "Lo construí con Next.js y Supabase, y lo pruebo en varias capas:",
+        items: [
+          "Más de 200 pruebas unitarias con Vitest y pruebas de base de datos con pgTAP para las reglas de Postgres.",
+          "48 pruebas end-to-end con Playwright y TypeScript sobre un Supabase local, en GitHub Actions en cada push.",
+          "Un smoke de solo lectura contra producción que corre solo después de cada deploy de Vercel: inicio, detalle, orden, paginación, filtros, búsqueda, login y páginas legales.",
+          "Un guard que corta cualquier petición que intente escribir (POST, PATCH, DELETE) y cualquier error de JavaScript, para que el smoke nunca toque datos reales.",
+          "El reporte de Playwright se publica en GitHub Pages aunque haya fallos, con captura y traza de cada prueba que falla.",
+        ],
+      },
+      result: [
+        "El primer smoke encontró un bug real en producción: una página fuera de rango mostraba \"catálogo no disponible\". Lo corregí con una prueba unitaria y una E2E que lo reproducen.",
+        "Cada deploy deja un reporte público que cualquiera puede abrir.",
+      ],
     },
     portfolio: {
       title: "Portafolio en React",

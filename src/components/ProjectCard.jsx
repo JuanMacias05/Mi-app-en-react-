@@ -37,8 +37,8 @@ function RichText({ value }) {
 export default function ProjectCard({ project }) {
   const { t } = useLanguage()
   const { ui } = t
-  const { title, subtitle, context, problem, solution, howItWorks, result, tags, demo, code, tests, dashboard, internal } = project
-  const hasLinks = demo || code || tests || dashboard
+  const { title, subtitle, context, problem, solution, howItWorks, result, tags, demo, code, tests, report, dashboard, internal } = project
+  const hasLinks = demo || code || tests || report || dashboard
   const linkHint = `${ui.of} ${title} (${ui.newTab})`
 
   const blocks = [
@@ -87,6 +87,12 @@ export default function ProjectCard({ project }) {
             {tests && (
               <a href={tests} target="_blank" rel="noopener noreferrer" className="text-link">
                 {ui.tests} <CheckIcon />
+                <span className="sr-only">{linkHint}</span>
+              </a>
+            )}
+            {report && (
+              <a href={report} target="_blank" rel="noopener noreferrer" className="text-link">
+                {ui.report} <ChartIcon />
                 <span className="sr-only">{linkHint}</span>
               </a>
             )}

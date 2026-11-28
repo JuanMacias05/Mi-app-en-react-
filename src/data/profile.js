@@ -29,7 +29,7 @@ export const sectionIds = ["experiencia", "sobre-mi", "proyectos", "educacion", 
 
 // Datos técnicos de cada caso de estudio; los textos van por id en los archivos de contenido.
 // featured ocupa todo el ancho; internal = proyecto de trabajo con código privado; tests = enlace a las pruebas;
-// dashboard = enlace interno al panel de calidad.
+// dashboard = enlace interno al panel de calidad; report = reporte de pruebas publicado en GitHub Pages.
 export const projectMeta = [
   {
     id: "test-report",
@@ -42,11 +42,19 @@ export const projectMeta = [
   },
   { id: "screenshots", internal: true, tags: ["Playwright", "GitHub Actions", "Kubernetes", "Allure"] },
   {
+    id: "bzrs",
+    tags: ["Next.js", "TypeScript", "Supabase", "Playwright", "Vitest", "pgTAP", "GitHub Actions", "Vercel"],
+    demo: "https://closets-monterrey-nl.vercel.app/",
+    code: "https://github.com/JuanMacias05/closets-monterrey",
+    report: "https://juanmacias05.github.io/closets-monterrey/",
+  },
+  {
     id: "portfolio",
     tags: ["React", "Vite", "CSS", "EmailJS", "Playwright", "axe", "GitHub Actions"],
     demo: "https://mi-app-en-react.vercel.app/",
     code: "https://github.com/JuanMacias05/Mi-app-en-react-",
     tests: "https://github.com/JuanMacias05/Mi-app-en-react-/tree/main/tests",
     dashboard: "/calidad",
+    report: "https://juanmacias05.github.io/Mi-app-en-react-/",
   },
 ]
