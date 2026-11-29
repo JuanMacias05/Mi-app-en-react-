@@ -56,6 +56,7 @@ El job de publicación corre aunque algo haya fallado: un panel que solo muestra
 | `tests/accesibilidad.spec.js` | Reglas WCAG 2.1 A/AA con axe en ambos idiomas, ambos temas, el formulario con errores y el menú móvil |
 | `tests/panel-calidad.spec.js` | Panel de calidad: resumen, filtros y búsqueda, enlaces al reporte, error de carga con reintento, formato desconocido, idioma, móvil y axe. Usa `tests/fixtures/calidad.json` (datos de prueba con un fallo y un flaky) en lugar de la red |
 | `scripts/calidad/resumen.test.mjs` | Pruebas unitarias del generador de `calidad.json`: conteo de estados, limpieza de errores, mínimos de Lighthouse, línea de tiempo, historial sin duplicados y con tope |
+| `scripts/cv/plantilla.test.mjs` | Pruebas unitarias de los CV: escape de HTML, negritas, enlaces, que las versiones ES y EN tengan la misma estructura y la línea de idiomas |
 
 ### Umbrales de Lighthouse
 
@@ -100,6 +101,16 @@ npm run dev                        # abre http://localhost:5173/calidad
 
 En local no hay línea de tiempo del pipeline ni enlaces al run: esos datos solo existen dentro de GitHub Actions.
 
+## CV en PDF
+
+Los dos CV (`public/cv-juan-macias.pdf` y `public/cv-juan-macias-en.pdf`) se generan de `scripts/cv/contenido.mjs`. Para cambiar uno, se edita ese archivo y se corre:
+
+```bash
+npm run cv
+```
+
+El script imprime cada CV con el Chromium de Playwright y escribe los PDF en `public/`, que se suben al repo junto con el cambio del contenido. Los PDF no se editan a mano: así tienen una sola capa de texto, que es la que leen los ATS. Necesita las fuentes Liberation y Noto Sans instaladas (en Ubuntu: `fonts-liberation` y `fonts-noto`).
+
 ## Variables de entorno
 
 | Variable | Descripción |
@@ -123,5 +134,6 @@ src/
 scripts/
   resumen-calidad.mjs   Genera calidad.json en el CI
   calidad/              Lógica del generador y sus pruebas unitarias
+  cv/                   Contenido, plantilla y generador de los CV en PDF (npm run cv)
 tests/          Pruebas Playwright (fixtures/ y helpers/ incluidos)
 ```

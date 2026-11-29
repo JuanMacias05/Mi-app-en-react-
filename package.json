@@ -13,6 +13,7 @@
     "test:report": "playwright show-report",
     "test:unit": "node --test \"scripts/**/*.test.mjs\"",
     "calidad:local": "node scripts/resumen-calidad.mjs --salida public/calidad.json",
+    "cv": "node scripts/cv/generar.mjs",
     "lighthouse": "npm run build && lhci autorun"
   },
   "dependencies": {
