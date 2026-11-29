@@ -189,7 +189,7 @@ const en = {
     },
     {
       title: "Languages",
-      skills: ["Spanish — Native", "English — B1, used daily in meetings and in writing"],
+      skills: ["Spanish — Native", "English — B1, in daily spoken and written use with a US-based team."],
     },
   ],
 
