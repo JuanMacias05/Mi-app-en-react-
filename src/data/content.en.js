@@ -76,7 +76,7 @@ const en = {
   },
 
   summary: [
-    { label: "Current role", value: "QA Automation Engineer at Gencise.ai" },
+    { label: "Latest role", value: "QA Automation Engineer at Gencise.ai" },
     { label: "Experience", value: "1.5+ years in software testing" },
     { label: "Focus", value: "E2E automation, CI/CD and full-stack development" },
     { label: "Education", value: "Software Development Engineering" },
@@ -87,7 +87,7 @@ const en = {
     {
       role: "QA Analyst / QA Automation Engineer",
       company: "Gencise.ai",
-      period: "May 2026 – Present · US insurtech, remote",
+      period: "May 2026 – December 2026 · US insurtech, remote",
       stats: [
         { value: "218", label: "PRs merged across 17 repositories" },
         { value: "200+", label: "PRs reviewed" },

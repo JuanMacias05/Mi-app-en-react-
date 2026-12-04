@@ -39,7 +39,7 @@ export const cvEs = {
       puestos: [
         {
           titulo: "QA Analyst / QA Automation Engineer, Gencise.ai (insurtech de EE. UU., remoto)",
-          fechas: "Mayo 2026 – Actual",
+          fechas: "Mayo 2026 – Diciembre 2026",
           destacado: "218 pull requests integrados en 17 repositorios · más de 200 PRs revisados · pruebas automatizadas en 6 productos",
           grupos: [
             {
@@ -159,7 +159,7 @@ export const cvEn = {
       puestos: [
         {
           titulo: "QA Analyst / QA Automation Engineer, Gencise.ai (US insurtech, remote)",
-          fechas: "May 2026 – Present",
+          fechas: "May 2026 – December 2026",
           destacado: "218 pull requests merged across 17 repositories · 200+ PRs reviewed · automated tests on 6 products",
           grupos: [
             {
