@@ -32,7 +32,7 @@ export const cvEs = {
     {
       titulo: "Perfil profesional",
       parrafo:
-        "QA Automation Engineer con más de 1.5 años de experiencia en pruebas de software, manuales y automatizadas. Experiencia práctica creando desde cero automatización de pruebas end-to-end, controles de calidad en CI/CD y reportes de resultados para una plataforma SaaS de seguros con varios productos. Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript/React (Next.js). Trabajo con Kubernetes, AWS y GitHub Actions, y uso agentes de IA para acelerar la creación y el análisis de pruebas.",
+        "Disponible de inmediato. QA Automation Engineer con más de 1.5 años de experiencia en pruebas de software, manuales y automatizadas. Especializado en pruebas seguras en producción y en aplicar agentes de IA a QA. Experiencia práctica creando desde cero automatización de pruebas end-to-end, controles de calidad en CI/CD y reportes de resultados para una plataforma SaaS de seguros con varios productos. Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript/React (Next.js). Trabajo con Kubernetes, AWS y GitHub Actions.",
     },
     {
       titulo: "Experiencia profesional",
@@ -47,13 +47,14 @@ export const cvEs = {
               puntos: [
                 "Construí y amplié la automatización E2E de 6 productos (Bar & Tavern, Transportation, Property Insurance, Multi-Rater, Broker AI y Admin) con **Python, Playwright y Behave (BDD/Gherkin)**: smoke, regresión, cálculo de primas, filtros, ordenamiento, paginación y validación de correos.",
                 "Participé en el framework de nueva generación del equipo (**pytest + Playwright**): un registro de casos en YAML con validación, pruebas smoke seguras para producción (verificaciones previas, bloqueo de red y botón de paro) y casos smoke y sanity aprobados para staging y producción.",
+                "Preparé y aprobé casos smoke de **Broker AI** para su rollout a producción.",
                 "Organicé las pruebas en 8 suites por etiquetas y agregué un estado de fallas conocidas (cuarentena) para que la corrida nocturna reporte solo errores reales de la aplicación.",
               ],
             },
             {
               titulo: "CI/CD e infraestructura",
               puntos: [
-                "Integré las pruebas en **GitHub Actions**, ejecutándose en pods de **Kubernetes** (Helm): corridas nocturnas, regresiones por producto y pruebas smoke en producción y demo que se lanzan solas después de cada despliegue.",
+                "Integré las pruebas en **GitHub Actions** y **Kubernetes** (Helm), y automaticé la ejecución de smoke y sanity después de cada despliegue a producción, junto con corridas nocturnas y regresiones por producto.",
                 "Reduje el tiempo de la corrida nocturna de unos 119 a unos 76 minutos (**36% más rápida**) repartiendo las suites pesadas entre semana y corriendo la regresión completa los domingos.",
                 "Hice el pipeline más confiable: un reintento automático cuando la falla es de infraestructura y no de la app, marcar en rojo los pods caídos o las corridas sin escenarios, y publicar los resultados aunque la corrida se interrumpa.",
               ],
@@ -62,6 +63,7 @@ export const cvEs = {
               titulo: "Reportes y gestión de pruebas",
               puntos: [
                 "Construí desde cero el reporte central de pruebas del equipo con **Allure en AWS S3**, con plugins propios: historial de corridas, resumen por producto, reporte de producción con datos ocultos y resultado de cada prueba con capturas de pantalla.",
+                "Construí un dashboard de salud de QA con datos de **522 corridas de S3**, con una vista ejecutiva y otra técnica por corrida.",
                 "Automaticé la publicación de resultados en **Jira Xray** (más de 60 casos de prueba con trazabilidad) y alertas en **Slack** que distinguen las fallas nuevas de las recurrentes, con enlace directo a la corrida que falló.",
                 "Creé un flujo de verificación UAT que revisa un ticket de Jira en Staging y le adjunta la evidencia.",
               ],
@@ -69,6 +71,7 @@ export const cvEs = {
             {
               titulo: "Desarrollo full-stack (correcciones y funcionalidades)",
               puntos: [
+                "Contribuí al agente interno de IA **Genie**, incluido el desarrollo de una regla para evaluar si un cambio está listo para desplegarse.",
                 "Entregué funcionalidades y correcciones en el producto principal: **Next.js 16 / React / TypeScript / Tailwind** en el frontend y **Python / FastAPI / PostgreSQL (migraciones con Alembic)** en el backend.",
                 "Construí de punta a punta el módulo de Problem Reports: búsqueda global, filtros, campos de estado y responsable, una página para que cada usuario vea sus propios reportes y sincronización bidireccional con **Jira** mediante una tarea programada.",
                 "Desarrollé un dashboard de analítica y adopción (endpoint de API más interfaz) con acceso solo para administradores.",
@@ -89,10 +92,7 @@ export const cvEs = {
         {
           titulo: "Coordinador de Operaciones, Syl 13 Seguridad Privada",
           fechas: "Enero 2025 – Enero 2026",
-          puntos: [
-            "Coordiné la cobertura de personal en las zonas asignadas, además de la nómina y la logística operativa.",
-            "Dirigí el reclutamiento y la capacitación del personal nuevo.",
-          ],
+          puntos: ["Coordiné cobertura de personal, nómina, logística operativa, reclutamiento y capacitación."],
         },
       ],
     },
@@ -152,7 +152,7 @@ export const cvEn = {
     {
       titulo: "Professional Summary",
       parrafo:
-        "QA Automation Engineer with 1.5+ years of software testing experience, manual and automated. Hands-on experience building end-to-end test automation, CI/CD quality gates and reporting from scratch for a multi-product insurance SaaS platform. I write production code as well as tests: Python (FastAPI) backends and TypeScript/React (Next.js) frontends. Comfortable on Kubernetes, AWS and GitHub Actions, and with using AI coding agents to speed up test creation and triage.",
+        "Available immediately. QA Automation Engineer with 1.5+ years of software testing experience, manual and automated. Specialized in production-safe testing and applying AI agents to QA. Hands-on experience building end-to-end test automation, CI/CD quality gates and reporting from scratch for a multi-product insurance SaaS platform. I write production code as well as tests: Python (FastAPI) backends and TypeScript/React (Next.js) frontends. Comfortable with Kubernetes, AWS and GitHub Actions.",
     },
     {
       titulo: "Experience",
@@ -167,13 +167,14 @@ export const cvEn = {
               puntos: [
                 "Built and expanded E2E automation for 6 products (Bar & Tavern, Transportation, Property Insurance, Multi-Rater, Broker AI, Admin) with **Python, Playwright and Behave (BDD/Gherkin)**: smoke, regression, rating and premium-math correctness, filters, sorting, pagination and email checks.",
                 "Contributed to the team's next-generation framework (**pytest + Playwright**): a YAML case registry with validation, production-safe smoke tests (preflight checks, network blocking, kill switch) and approved smoke/sanity cases for staging and production.",
+                "Prepared and approved **Broker AI** smoke cases for its production rollout.",
                 "Organized tests into 8 tagged suites, and added a known-failure (quarantine) status so the nightly run reports only real application bugs.",
               ],
             },
             {
               titulo: "CI/CD and infrastructure",
               puntos: [
-                "Wired tests into **GitHub Actions**, running in **Kubernetes** pods (Helm): nightly runs, per-product regression runs, and production and demo smoke tests that start automatically after every deploy.",
+                "Wired tests into **GitHub Actions** and **Kubernetes** (Helm), and automated smoke and sanity runs after every production deploy, alongside nightly runs and per-product regression.",
                 "Cut nightly run time from about 119 to about 76 minutes (**36% faster**) by splitting heavy suites across weekdays and running a full regression on Sundays.",
                 "Made the pipeline more reliable: one automatic retry when the failure is infrastructure rather than the app, failing red on dead pods or zero-scenario runs, and publishing results even when a run is interrupted.",
               ],
@@ -182,6 +183,7 @@ export const cvEn = {
               titulo: "Reporting and test management",
               puntos: [
                 "Built the team's central test report from scratch with **Allure on AWS S3**, adding custom plugins: run history, per-product overview, a redacted production report, and per-test results with screenshots.",
+                "Built a QA health dashboard from **522 S3 runs**, with an executive view and a technical view for each run.",
                 "Automated publishing of results to **Jira Xray** (60+ test cases with traceability) and **Slack** alerts that separate new failures from recurring ones, with links to the exact failed run.",
                 "Built a UAT verification flow that checks a Jira ticket in Staging and attaches the evidence to it.",
               ],
@@ -189,6 +191,7 @@ export const cvEn = {
             {
               titulo: "Full-stack development (bug fixes and features)",
               puntos: [
+                "Contributed to **Genie**, the internal AI agent, including a rule to assess whether a change is ready to ship.",
                 "Shipped features and fixes in the main product: **Next.js 16 / React / TypeScript / Tailwind** on the frontend and **Python / FastAPI / PostgreSQL (Alembic migrations)** on the backend.",
                 "Built the Problem Reports module end to end: global search, filters, status and assignee fields, a reporter's own report page, and two-way **Jira** sync with a scheduled job.",
                 "Built an analytics/adoption dashboard (API endpoint plus UI) restricted to admin users.",
@@ -209,10 +212,7 @@ export const cvEn = {
         {
           titulo: "Operations Coordinator, Syl 13 Seguridad Privada",
           fechas: "Jan 2025 – Jan 2026",
-          puntos: [
-            "Coordinated staff coverage across assigned zones, plus payroll and operational logistics.",
-            "Led recruiting and training for new staff.",
-          ],
+          puntos: ["Coordinated staffing, payroll, operational logistics, recruitment and training."],
         },
       ],
     },
