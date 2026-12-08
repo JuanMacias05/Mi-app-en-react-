@@ -781,6 +781,12 @@ body::before {
   white-space: nowrap;
 }
 
+@media (max-width: 640px) {
+  .timeline-period {
+    white-space: normal;
+  }
+}
+
 .timeline-note {
   margin-top: 8px;
 }

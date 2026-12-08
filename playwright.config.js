@@ -24,7 +24,11 @@ export default defineConfig({
 
   projects: [
     { name: "escritorio", use: { ...devices["Desktop Chrome"] }, grepInvert: /@movil/ },
-    { name: "movil", use: { ...devices["Pixel 7"] }, grep: /@movil/ },
+    {
+      name: "movil",
+      use: { ...devices["Pixel 7"], deviceScaleFactor: 1, isMobile: false, hasTouch: true },
+      grep: /@movil/,
+    },
   ],
 
   // Prueba la versión de producción, igual a la que publica Vercel.
