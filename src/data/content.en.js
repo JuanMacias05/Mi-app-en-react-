@@ -77,7 +77,7 @@ const en = {
 
   summary: [
     { label: "Latest role", value: "QA Automation Engineer at Gencise.ai" },
-    { label: "Experience", value: "2.5+ years as a QA Automation Engineer / SDET" },
+    { label: "Experience", value: "2 years as a QA Automation Engineer / SDET" },
     { label: "Focus", value: "E2E automation, CI/CD and full-stack development" },
     { label: "Education", value: "Software Development Engineering" },
     { label: "Languages", value: "Native Spanish · English B1" },
@@ -85,9 +85,9 @@ const en = {
 
   experience: [
     {
-      role: "QA Analyst / QA Automation Engineer",
-      company: "Gencise.ai",
-      period: "May 2026 – December 2026 · US insurtech, remote",
+      role: "QA Analyst / SDET",
+      company: "Gencise AI",
+      period: "February 2026 – December 2026 · 11 months · US insurtech, remote",
       stats: [
         { value: "218", label: "PRs merged across 17 repositories" },
         { value: "200+", label: "PRs reviewed" },
@@ -132,9 +132,9 @@ const en = {
       ],
     },
     {
-      role: "QA Intern",
+      role: "QA Tester",
       company: "MBQ Group",
-      period: "Jun 2025 – Apr 2026",
+      period: "January 2025 – January 2026 · 1 year, 1 month",
       groups: [
         {
           title: "Manual testing",
@@ -162,7 +162,7 @@ const en = {
   ],
 
   about: [
-    "I'm a QA Automation Engineer with 2.5+ years of software testing experience, manual and automated. My job is to find what slips through: tests that pass when they shouldn't, reports that don't say where something failed, evidence that gets lost along the way.",
+    "I'm a QA Automation Engineer / SDET with 2 years of QA experience in manual and automated software testing. My job is to find what slips through: tests that pass when they shouldn't, reports that don't say where something failed, evidence that gets lost along the way.",
     "I write production code as well as tests: Python (FastAPI) backends and TypeScript/React (Next.js) frontends. Knowing how the things I test are built helps me design better cases and fix what I find. I use AI coding agents (Claude Code and Codex) to design test cases, write automation and triage failures.",
   ],
 

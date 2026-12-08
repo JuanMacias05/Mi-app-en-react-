@@ -77,7 +77,7 @@ const es = {
 
   summary: [
     { label: "Último rol", value: "QA Automation Engineer en Gencise.ai" },
-    { label: "Experiencia", value: "Más de 2.5 años como QA Automation Engineer / SDET" },
+    { label: "Experiencia", value: "2 años como QA Automation Engineer / SDET" },
     { label: "Enfoque", value: "Automatización E2E, CI/CD y desarrollo full-stack" },
     { label: "Formación", value: "Ing. en Desarrollo de Software" },
     { label: "Idiomas", value: "Español nativo · Inglés B1" },
@@ -85,9 +85,9 @@ const es = {
 
   experience: [
     {
-      role: "QA Analyst / QA Automation Engineer",
-      company: "Gencise.ai",
-      period: "Mayo 2026 – Diciembre 2026 · insurtech de EE. UU., remoto",
+      role: "QA Analyst / SDET",
+      company: "Gencise AI",
+      period: "Febrero 2026 – Diciembre 2026 · 11 meses · insurtech de EE. UU., remoto",
       stats: [
         { value: "218", label: "PRs integrados en 17 repositorios" },
         { value: "200+", label: "PRs revisados" },
@@ -132,9 +132,9 @@ const es = {
       ],
     },
     {
-      role: "QA Intern",
+      role: "QA Tester",
       company: "MBQ Group",
-      period: "Junio 2025 – Abril 2026",
+      period: "Enero 2025 – Enero 2026 · 1 año, 1 mes",
       groups: [
         {
           title: "Pruebas manuales",
@@ -162,7 +162,7 @@ const es = {
   ],
 
   about: [
-    "Soy QA Automation Engineer con más de 2.5 años en pruebas de software, manuales y automatizadas. Mi trabajo es encontrar lo que se escapa: pruebas que pasan cuando no deberían, reportes que no dicen dónde falló algo y evidencia que se pierde en el camino.",
+    "Soy QA Automation Engineer / SDET con 2 años de experiencia en QA y pruebas de software manuales y automatizadas. Mi trabajo es encontrar lo que se escapa: pruebas que pasan cuando no deberían, reportes que no dicen dónde falló algo y evidencia que se pierde en el camino.",
     "Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript y React (Next.js). Entender cómo se construye lo que pruebo me ayuda a diseñar mejores casos y a corregir lo que encuentro. Uso agentes de IA (Claude Code y Codex) para diseñar casos de prueba, escribir la automatización y analizar fallos.",
   ],
 
