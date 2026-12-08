@@ -77,7 +77,7 @@ const en = {
 
   summary: [
     { label: "Latest role", value: "QA Automation Engineer at Gencise.ai" },
-    { label: "Experience", value: "2.5+ years in software testing" },
+    { label: "Experience", value: "2.5+ years as a QA Automation Engineer / SDET" },
     { label: "Focus", value: "E2E automation, CI/CD and full-stack development" },
     { label: "Education", value: "Software Development Engineering" },
     { label: "Languages", value: "Native Spanish · English B1" },
