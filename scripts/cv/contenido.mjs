@@ -32,7 +32,7 @@ export const cvEs = {
     {
       titulo: "Perfil profesional",
       parrafo:
-        "Disponible de inmediato. QA Automation Engineer con más de 1.5 años de experiencia en pruebas de software, manuales y automatizadas. Especializado en pruebas seguras en producción y en aplicar agentes de IA a QA. Experiencia práctica creando desde cero automatización de pruebas end-to-end, controles de calidad en CI/CD y reportes de resultados para una plataforma SaaS de seguros con varios productos. Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript/React (Next.js). Trabajo con Kubernetes, AWS y GitHub Actions.",
+        "Disponible de inmediato. QA Automation Engineer con más de 2.5 años de experiencia en pruebas de software, manuales y automatizadas. Especializado en pruebas seguras en producción y en aplicar agentes de IA a QA. Experiencia práctica creando desde cero automatización de pruebas end-to-end, controles de calidad en CI/CD y reportes de resultados para una plataforma SaaS de seguros con varios productos. Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript/React (Next.js). Trabajo con Kubernetes, AWS y GitHub Actions.",
     },
     {
       titulo: "Experiencia profesional",
@@ -152,7 +152,7 @@ export const cvEn = {
     {
       titulo: "Professional Summary",
       parrafo:
-        "Available immediately. QA Automation Engineer with 1.5+ years of software testing experience, manual and automated. Specialized in production-safe testing and applying AI agents to QA. Hands-on experience building end-to-end test automation, CI/CD quality gates and reporting from scratch for a multi-product insurance SaaS platform. I write production code as well as tests: Python (FastAPI) backends and TypeScript/React (Next.js) frontends. Comfortable with Kubernetes, AWS and GitHub Actions.",
+        "Available immediately. QA Automation Engineer with 2.5+ years of software testing experience, manual and automated. Specialized in production-safe testing and applying AI agents to QA. Hands-on experience building end-to-end test automation, CI/CD quality gates and reporting from scratch for a multi-product insurance SaaS platform. I write production code as well as tests: Python (FastAPI) backends and TypeScript/React (Next.js) frontends. Comfortable with Kubernetes, AWS and GitHub Actions.",
     },
     {
       titulo: "Experience",

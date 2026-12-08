@@ -77,7 +77,7 @@ const es = {
 
   summary: [
     { label: "Último rol", value: "QA Automation Engineer en Gencise.ai" },
-    { label: "Experiencia", value: "Más de 1.5 años en pruebas de software" },
+    { label: "Experiencia", value: "Más de 2.5 años en pruebas de software" },
     { label: "Enfoque", value: "Automatización E2E, CI/CD y desarrollo full-stack" },
     { label: "Formación", value: "Ing. en Desarrollo de Software" },
     { label: "Idiomas", value: "Español nativo · Inglés B1" },
@@ -162,7 +162,7 @@ const es = {
   ],
 
   about: [
-    "Soy QA Automation Engineer con más de 1.5 años en pruebas de software, manuales y automatizadas. Mi trabajo es encontrar lo que se escapa: pruebas que pasan cuando no deberían, reportes que no dicen dónde falló algo y evidencia que se pierde en el camino.",
+    "Soy QA Automation Engineer con más de 2.5 años en pruebas de software, manuales y automatizadas. Mi trabajo es encontrar lo que se escapa: pruebas que pasan cuando no deberían, reportes que no dicen dónde falló algo y evidencia que se pierde en el camino.",
     "Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript y React (Next.js). Entender cómo se construye lo que pruebo me ayuda a diseñar mejores casos y a corregir lo que encuentro. Uso agentes de IA (Claude Code y Codex) para diseñar casos de prueba, escribir la automatización y analizar fallos.",
   ],
 
