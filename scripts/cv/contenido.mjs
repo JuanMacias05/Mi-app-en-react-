@@ -32,14 +32,14 @@ export const cvEs = {
     {
       titulo: "Perfil profesional",
       parrafo:
-        "Disponible de inmediato. QA Automation Engineer / SDET con más de 2.5 años de experiencia, realizando pruebas de software manuales y automatizadas. Especializado en pruebas seguras en producción y en aplicar agentes de IA a QA. Experiencia práctica creando desde cero automatización de pruebas end-to-end, controles de calidad en CI/CD y reportes de resultados para una plataforma SaaS de seguros con varios productos. Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript/React (Next.js). Trabajo con Kubernetes, AWS y GitHub Actions.",
+        "Disponible de inmediato. QA Automation Engineer / SDET con 2 años de experiencia en QA, realizando pruebas de software manuales y automatizadas. Especializado en pruebas seguras en producción y en aplicar agentes de IA a QA. Experiencia práctica creando desde cero automatización de pruebas end-to-end, controles de calidad en CI/CD y reportes de resultados para una plataforma SaaS de seguros con varios productos. Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript/React (Next.js). Trabajo con Kubernetes, AWS y GitHub Actions.",
     },
     {
       titulo: "Experiencia profesional",
       puestos: [
         {
-          titulo: "QA Analyst / QA Automation Engineer, Gencise.ai (insurtech de EE. UU., remoto)",
-          fechas: "Mayo 2026 – Diciembre 2026",
+          titulo: "QA Analyst / SDET, Gencise AI (insurtech de EE. UU., remoto)",
+          fechas: "Febrero 2026 – Diciembre 2026 · 11 meses",
           destacado: "218 pull requests integrados en 17 repositorios · más de 200 PRs revisados · pruebas automatizadas en 6 productos",
           grupos: [
             {
@@ -82,8 +82,8 @@ export const cvEs = {
           ],
         },
         {
-          titulo: "QA Intern, MBQ Group",
-          fechas: "Junio 2025 – Abril 2026",
+          titulo: "QA Tester, MBQ Group",
+          fechas: "Enero 2025 – Enero 2026 · 1 año, 1 mes",
           puntos: [
             "Ejecuté pruebas manuales funcionales y de regresión siguiendo los procedimientos internos de QA, y documenté resultados y evidencias.",
             "Reporté y di seguimiento a defectos con el equipo de desarrollo, y mantuve organizada la documentación del proyecto.",
@@ -152,14 +152,14 @@ export const cvEn = {
     {
       titulo: "Professional Summary",
       parrafo:
-        "Available immediately. QA Automation Engineer / SDET with 2.5+ years of experience performing manual and automated software testing. Specialized in production-safe testing and applying AI agents to QA. Hands-on experience building end-to-end test automation, CI/CD quality gates and reporting from scratch for a multi-product insurance SaaS platform. I write production code as well as tests: Python (FastAPI) backends and TypeScript/React (Next.js) frontends. Comfortable with Kubernetes, AWS and GitHub Actions.",
+        "Available immediately. QA Automation Engineer / SDET with 2 years of QA experience performing manual and automated software testing. Specialized in production-safe testing and applying AI agents to QA. Hands-on experience building end-to-end test automation, CI/CD quality gates and reporting from scratch for a multi-product insurance SaaS platform. I write production code as well as tests: Python (FastAPI) backends and TypeScript/React (Next.js) frontends. Comfortable with Kubernetes, AWS and GitHub Actions.",
     },
     {
       titulo: "Experience",
       puestos: [
         {
-          titulo: "QA Analyst / QA Automation Engineer, Gencise.ai (US insurtech, remote)",
-          fechas: "May 2026 – December 2026",
+          titulo: "QA Analyst / SDET, Gencise AI (US insurtech, remote)",
+          fechas: "February 2026 – December 2026 · 11 months",
           destacado: "218 pull requests merged across 17 repositories · 200+ PRs reviewed · automated tests on 6 products",
           grupos: [
             {
@@ -202,8 +202,8 @@ export const cvEn = {
           ],
         },
         {
-          titulo: "QA Intern, MBQ Group",
-          fechas: "Jun 2025 – Apr 2026",
+          titulo: "QA Tester, MBQ Group",
+          fechas: "January 2025 – January 2026 · 1 year, 1 month",
           puntos: [
             "Ran manual functional and regression tests following internal QA procedures, and documented results and evidence.",
             "Reported and tracked defects with the development team, and kept the project documentation organized.",
