@@ -29,7 +29,8 @@ const es = {
     ciTests: "pruebas E2E",
     ciLink: "Ver el panel de calidad",
     skills: "Habilidades",
-    projectsLead: "Casos de estudio: el problema, cómo lo resolví y qué se logró.",
+    projectsLead: "Casos de estudio de QA: el problema, la solución, las pruebas y el resultado.",
+    projectsCta: "Ver proyectos de QA",
     caseStudy: { problem: "Problema", solution: "Solución", howItWorks: "Cómo funciona", result: "Resultado" },
     technologies: "Tecnologías",
     demo: "Demo",
@@ -89,8 +90,8 @@ const es = {
       company: "Gencise AI",
       period: "Febrero 2026 – Diciembre 2026 · 11 meses · insurtech de EE. UU., remoto",
       stats: [
-        { value: "218", label: "PRs integrados en 17 repositorios" },
-        { value: "200+", label: "PRs revisados" },
+        { value: "218", label: "PRs en los que contribuí · 17 repositorios" },
+        { value: "200+", label: "PRs que revisé" },
         { value: "6", label: "productos con pruebas automatizadas" },
         { value: "36%", label: "más rápida la corrida nocturna" },
       ],
@@ -141,20 +142,6 @@ const es = {
           items: [
             "Ejecuté pruebas manuales funcionales y de regresión siguiendo los procedimientos internos de QA, y documenté resultados y evidencias.",
             "Reporté y di seguimiento a defectos con el equipo de desarrollo, y mantuve organizada la documentación del proyecto.",
-          ],
-        },
-      ],
-    },
-    {
-      role: "Coordinador de Operaciones",
-      company: "Syl 13 Seguridad Privada",
-      period: "Enero 2025 – Enero 2026",
-      groups: [
-        {
-          title: "Operaciones y equipo",
-          items: [
-            "Coordiné la cobertura de personal en las zonas asignadas, además de la nómina y la logística operativa.",
-            "Dirigí el reclutamiento y la capacitación del personal nuevo.",
           ],
         },
       ],

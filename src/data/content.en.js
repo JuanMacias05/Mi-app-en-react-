@@ -29,7 +29,8 @@ const en = {
     ciTests: "E2E tests",
     ciLink: "See the quality dashboard",
     skills: "Skills",
-    projectsLead: "Case studies: the problem, how I solved it and what it achieved.",
+    projectsLead: "QA case studies: the problem, the solution, the testing, and the result.",
+    projectsCta: "See QA projects",
     caseStudy: { problem: "Problem", solution: "Solution", howItWorks: "How it works", result: "Result" },
     technologies: "Technologies",
     demo: "Demo",
@@ -89,8 +90,8 @@ const en = {
       company: "Gencise AI",
       period: "February 2026 – December 2026 · 11 months · US insurtech, remote",
       stats: [
-        { value: "218", label: "PRs merged across 17 repositories" },
-        { value: "200+", label: "PRs reviewed" },
+        { value: "218", label: "PRs I contributed to · 17 repositories" },
+        { value: "200+", label: "PRs I reviewed" },
         { value: "6", label: "products with automated tests" },
         { value: "36%", label: "faster nightly run" },
       ],
@@ -141,20 +142,6 @@ const en = {
           items: [
             "Ran manual functional and regression tests following internal QA procedures, and documented results and evidence.",
             "Reported and tracked defects with the development team, and kept the project documentation organized.",
-          ],
-        },
-      ],
-    },
-    {
-      role: "Operations Coordinator",
-      company: "Syl 13 Seguridad Privada",
-      period: "Jan 2025 – Jan 2026",
-      groups: [
-        {
-          title: "Operations and team",
-          items: [
-            "Coordinated staff coverage across assigned zones, plus payroll and operational logistics.",
-            "Led recruiting and training for new staff.",
           ],
         },
       ],

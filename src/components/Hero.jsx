@@ -35,6 +35,7 @@ export default function Hero() {
               <DownloadIcon />
               {ui.downloadCv}
             </a>
+            <a href="#proyectos" className="btn btn-secondary">{ui.projectsCta}</a>
             <a href="#contacto" className="btn btn-secondary">{ui.contactCta}</a>
           </div>
 
