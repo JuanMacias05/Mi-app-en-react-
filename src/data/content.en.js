@@ -3,7 +3,7 @@
 const en = {
   meta: {
     title: "Juan Macias — Software Developer in Test (SDET)",
-    description: "SDET / QA Automation & Frontend Engineer: Playwright E2E automation, GitHub Actions CI/CD, Allure reporting, and frontend/backend development with React, Next.js, and FastAPI.",
+    description: "Software Developer in Test (SDET): E2E automation (UI, API, and integration) with Playwright, GitHub Actions CI/CD, and Allure reporting. Also ships Python (FastAPI) and React (Next.js) product code.",
   },
 
   ui: {
@@ -29,8 +29,8 @@ const en = {
     ciTests: "E2E tests",
     ciLink: "See the quality dashboard",
     skills: "Skills",
-    projectsLead: "Development and quality projects: product code, automation, CI/CD, and results.",
-    projectsCta: "See development and QA projects",
+    projectsLead: "Quality and automation case studies: problem, solution, testing, and result, plus product code.",
+    projectsCta: "See QA and SDET projects",
     caseStudy: { problem: "Problem", solution: "Solution", howItWorks: "How it works", result: "Result" },
     technologies: "Technologies",
     demo: "Demo",
@@ -42,7 +42,7 @@ const en = {
     noPublicLinks: "No public links yet",
     pipelineLabel: (n, titles) => `Pipeline flow in ${n} steps: ${titles}.`,
     step: "Step",
-    contactLead: "I'm looking for opportunities in SDET, QA automation, and frontend development. If my profile fits your team, write to me and I'll get back to you soon.",
+    contactLead: "I'm looking for opportunities as a Software Developer in Test (SDET) or QA Automation Engineer. If my profile fits your team, write to me and I'll get back to you soon.",
     form: {
       name: "Name",
       email: "Email",
@@ -71,15 +71,15 @@ const en = {
   hero: {
     availability: "Open to new opportunities",
     role: "Software Developer in Test (SDET)",
-    tagline: "I build software and Playwright E2E automation, integrate tests into CI/CD, and create clear reports for reliable releases.",
+    tagline: "E2E automation (UI, API, and integration) with Playwright, CI/CD quality gates, and clear reports for reliable releases.",
     studies: "Software Development Engineering student.",
     workMode: "Monterrey, Mexico · Remote or hybrid",
   },
 
   summary: [
     { label: "Latest role", value: "Software Developer in Test (SDET) at Gencise AI" },
-    { label: "Experience", value: "SDET, QA automation, and software development" },
-    { label: "Focus", value: "Playwright, CI/CD, React, and frontend/backend development" },
+    { label: "Experience", value: "2 years in manual QA, automation, and SDET" },
+    { label: "Focus", value: "Playwright, CI/CD, API/integration, and product code" },
     { label: "Education", value: "Software Development Engineering" },
     { label: "Languages", value: "Native Spanish · English B1" },
   ],
@@ -88,7 +88,7 @@ const en = {
     {
       role: "Software Developer in Test (SDET)",
       company: "Gencise AI",
-      period: "February 2026 – December 2026 · 11 months · US insurtech, remote",
+      period: "February 2026 – December 2026 · 11 months · US multi-vertical SaaS insurtech, remote",
       stats: [
         { value: "218", label: "PRs I contributed to · 17 repositories" },
         { value: "200+", label: "PRs I reviewed" },
@@ -99,9 +99,9 @@ const en = {
         {
           title: "Test automation and framework",
           items: [
-            "Built and expanded E2E automation for 6 products (Bar & Tavern, Transportation, Property Insurance, Multi-Rater, Broker AI, Admin) with Python, Playwright and Behave (BDD/Gherkin): smoke, regression, rating and premium-math correctness, filters, sorting, pagination and email checks.",
-            "Contributed to the team's next-generation framework (pytest + Playwright): a YAML case registry with validation, production-safe smoke tests (preflight checks, network blocking, kill switch) and approved smoke/sanity cases for staging and production.",
-            "Organized tests into 8 tagged suites, and added a known-failure (quarantine) status so the nightly run reports only real application bugs.",
+            "Built and expanded automation for 6 products (Bar & Tavern, Transportation, Property Insurance, Multi-Rater, Broker AI, Admin) with Python, Playwright and Behave (BDD/Gherkin): UI, API, smoke, regression, rating and premium-math correctness, filters, sorting, pagination and email checks.",
+            "Contributed to the team's next-generation framework (pytest + Playwright): a validated YAML case registry, isolated test environments and test data (staging, production, and demo), production-safe smoke tests (preflight checks, network blocking, kill switch) and approved cases for staging and production.",
+            "Partnered with developers and product to translate acceptance criteria into automated test cases; organized tests into 8 tagged suites and added a known-failure (quarantine) status so the nightly run reports only real application bugs.",
           ],
         },
         {
@@ -116,7 +116,7 @@ const en = {
           title: "Reporting and test management",
           items: [
             "Built the team's central test report from scratch with Allure on AWS S3, adding custom plugins: run history, per-product overview, a redacted production report, and per-test results with screenshots.",
-            "Automated publishing of results to Jira Xray (60+ test cases with traceability) and Slack alerts that separate new failures from recurring ones, with links to the exact failed run.",
+            "Automated publishing of results to Jira Xray (60+ test cases with traceability), Slack alerts separating new failures from recurring ones with links to the failed run, and reproducible bug reports backed by root-cause analysis.",
             "Built a UAT verification flow that checks a Jira ticket in Staging and attaches the evidence to it.",
           ],
         },
@@ -149,18 +149,18 @@ const en = {
   ],
 
   about: [
-    "I'm a software engineer focused on quality, automation, and development, with experience as an SDET. I build E2E tests, integrate quality checks into CI/CD, and develop frontend/backend features and fixes with React, Next.js, and FastAPI.",
+    "I'm a Software Developer in Test (SDET) with 2 years of QA experience in manual and automated testing (UI, API, and integration). My job is to find what slips through: tests that pass when they shouldn't, reports that don't say where something failed, evidence that gets lost along the way.",
     "I write production code as well as tests: Python (FastAPI) backends and TypeScript/React (Next.js) frontends. Knowing how the things I test are built helps me design better cases and fix what I find. I use AI coding agents (Claude Code and Codex) to design test cases, write automation and triage failures.",
   ],
 
   skillGroups: [
     {
       title: "Test automation",
-      skills: ["Playwright", "pytest", "Behave (BDD / Gherkin)", "Allure", "API testing (requests, Postman)"],
+      skills: ["Playwright", "pytest", "Behave (BDD / Gherkin)", "Allure", "UI, API & integration testing (requests, Postman, pgTAP)"],
     },
     {
       title: "Test management",
-      skills: ["Jira", "Xray", "Test case design", "Smoke / Sanity / Regression / UAT", "Code review", "Flaky test root-cause analysis"],
+      skills: ["Jira", "Xray", "Acceptance criteria & test case design", "Test data & environments", "Smoke / Sanity / Regression / UAT", "Flaky test root-cause analysis", "Code review"],
     },
     {
       title: "CI/CD and cloud",

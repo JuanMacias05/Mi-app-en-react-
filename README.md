@@ -2,7 +2,7 @@
 
 [![Pruebas E2E](https://github.com/JuanMacias05/Mi-app-en-react-/actions/workflows/tests.yml/badge.svg)](https://github.com/JuanMacias05/Mi-app-en-react-/actions/workflows/tests.yml)
 
-Portafolio personal de **QA Automation Engineer / SDET**, en español e inglés.
+Portafolio personal de **Software Developer in Test (SDET)**, en español e inglés.
 
 **🌐 Sitio:** https://mi-app-en-react.vercel.app/
 **📈 Panel de calidad:** https://mi-app-en-react.vercel.app/calidad (resultados reales del último run del CI)

@@ -3,7 +3,7 @@
 const es = {
   meta: {
     title: "Juan Macias — Software Developer in Test (SDET)",
-    description: "SDET / QA Automation & Frontend Engineer: automatización E2E con Playwright, CI/CD con GitHub Actions, reportes Allure y desarrollo de frontend y backend con React, Next.js y FastAPI.",
+    description: "Software Developer in Test (SDET): automatización E2E (UI, API e integración) con Playwright, CI/CD con GitHub Actions y reportes Allure. También desarrollo en Python (FastAPI) y React (Next.js).",
   },
 
   ui: {
@@ -29,8 +29,8 @@ const es = {
     ciTests: "pruebas E2E",
     ciLink: "Ver el panel de calidad",
     skills: "Habilidades",
-    projectsLead: "Proyectos de desarrollo y calidad: código de producto, automatización, CI/CD y resultados.",
-    projectsCta: "Ver proyectos de desarrollo y QA",
+    projectsLead: "Casos de estudio de calidad y automatización: problema, solución, pruebas y resultado, más código de producto.",
+    projectsCta: "Ver proyectos de QA y SDET",
     caseStudy: { problem: "Problema", solution: "Solución", howItWorks: "Cómo funciona", result: "Resultado" },
     technologies: "Tecnologías",
     demo: "Demo",
@@ -42,7 +42,7 @@ const es = {
     noPublicLinks: "Sin enlaces públicos por ahora",
     pipelineLabel: (n, titles) => `Flujo del pipeline en ${n} pasos: ${titles}.`,
     step: "Paso",
-    contactLead: "Estoy buscando oportunidades en SDET, automatización de QA y desarrollo frontend. Si mi perfil encaja con tu equipo, escríbeme y te respondo pronto.",
+    contactLead: "Estoy buscando oportunidades como Software Developer in Test (SDET) o QA Automation Engineer. Si mi perfil encaja con tu equipo, escríbeme y te respondo pronto.",
     form: {
       name: "Nombre",
       email: "Correo",
@@ -71,15 +71,15 @@ const es = {
   hero: {
     availability: "Disponible para nuevas oportunidades",
     role: "Software Developer in Test (SDET)",
-    tagline: "Desarrollo software y automatización E2E con Playwright; integro pruebas en CI/CD y creo reportes claros para entregar cambios confiables.",
+    tagline: "Automatización E2E (UI, API e integración) con Playwright, controles de calidad en CI/CD y reportes claros para desplegar cambios confiables.",
     studies: "Estudiante de Ingeniería en Desarrollo de Software.",
     workMode: "Monterrey, México · Remoto o híbrido",
   },
 
   summary: [
     { label: "Último rol", value: "Software Developer in Test (SDET) en Gencise AI" },
-    { label: "Experiencia", value: "SDET, automatización de QA y desarrollo de software" },
-    { label: "Enfoque", value: "Playwright, CI/CD, React y desarrollo frontend/backend" },
+    { label: "Experiencia", value: "2 años en QA manual, automatización y SDET" },
+    { label: "Enfoque", value: "Playwright, CI/CD, API/integración y código de producto" },
     { label: "Formación", value: "Ing. en Desarrollo de Software" },
     { label: "Idiomas", value: "Español nativo · Inglés B1" },
   ],
@@ -88,7 +88,7 @@ const es = {
     {
       role: "Software Developer in Test (SDET)",
       company: "Gencise AI",
-      period: "Febrero 2026 – Diciembre 2026 · 11 meses · insurtech de EE. UU., remoto",
+      period: "Febrero 2026 – Diciembre 2026 · 11 meses · insurtech SaaS multi-vertical de EE. UU., remoto",
       stats: [
         { value: "218", label: "PRs en los que contribuí · 17 repositorios" },
         { value: "200+", label: "PRs que revisé" },
@@ -99,9 +99,9 @@ const es = {
         {
           title: "Automatización y framework de pruebas",
           items: [
-            "Construí y amplié la automatización E2E de 6 productos (Bar & Tavern, Transportation, Property Insurance, Multi-Rater, Broker AI y Admin) con Python, Playwright y Behave (BDD/Gherkin): smoke, regresión, cálculo de primas, filtros, ordenamiento, paginación y validación de correos.",
-            "Participé en el framework de nueva generación del equipo (pytest + Playwright): un registro de casos en YAML con validación, pruebas smoke seguras para producción (verificaciones previas, bloqueo de red y botón de paro) y casos smoke y sanity aprobados para staging y producción.",
-            "Organicé las pruebas en 8 suites por etiquetas y agregué un estado de fallas conocidas (cuarentena) para que la corrida nocturna reporte solo errores reales de la aplicación.",
+            "Construí y amplié la automatización de 6 productos (Bar & Tavern, Transportation, Property Insurance, Multi-Rater, Broker AI y Admin) con Python, Playwright y Behave (BDD/Gherkin): pruebas UI, API, smoke, regresión, cálculo de primas, filtros, ordenamiento, paginación y validación de correos.",
+            "Participé en el framework de nueva generación del equipo (pytest + Playwright): registro de casos en YAML con validación, datos y ambientes de prueba aislados (staging, producción y demo), pruebas smoke seguras para producción (verificaciones previas, bloqueo de red y botón de paro) y casos aprobados para staging y producción.",
+            "Colaboré con desarrollo y producto para traducir criterios de aceptación en casos automatizados; organicé las pruebas en 8 suites por etiquetas y agregué un estado de fallas conocidas (cuarentena) para que la corrida nocturna reporte solo errores reales.",
           ],
         },
         {
@@ -116,7 +116,7 @@ const es = {
           title: "Reportes y gestión de pruebas",
           items: [
             "Construí desde cero el reporte central de pruebas del equipo con Allure en AWS S3, con plugins propios: historial de corridas, resumen por producto, reporte de producción con datos ocultos y resultado de cada prueba con capturas de pantalla.",
-            "Automaticé la publicación de resultados en Jira Xray (más de 60 casos de prueba con trazabilidad) y alertas en Slack que distinguen las fallas nuevas de las recurrentes, con enlace directo a la corrida que falló.",
+            "Automaticé la publicación de resultados en Jira Xray (más de 60 casos de prueba con trazabilidad), alertas en Slack que distinguen fallas nuevas de recurrentes con enlace a la corrida, y documentación de bugs reproducibles tras el análisis de causa raíz.",
             "Creé un flujo de verificación UAT que revisa un ticket de Jira en Staging y le adjunta la evidencia.",
           ],
         },
@@ -149,18 +149,18 @@ const es = {
   ],
 
   about: [
-    "Soy ingeniero de software enfocado en calidad, automatización y desarrollo, con experiencia como SDET. Construyo pruebas E2E, integro validaciones en CI/CD y desarrollo funcionalidades y correcciones frontend/backend con React, Next.js y FastAPI.",
+    "Soy Software Developer in Test (SDET) con 2 años de experiencia en QA y pruebas manuales y automatizadas (UI, API e integración). Mi trabajo es encontrar lo que se escapa: pruebas que pasan cuando no deberían, reportes que no dicen dónde falló algo y evidencia que se pierde en el camino.",
     "Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript y React (Next.js). Entender cómo se construye lo que pruebo me ayuda a diseñar mejores casos y a corregir lo que encuentro. Uso agentes de IA (Claude Code y Codex) para diseñar casos de prueba, escribir la automatización y analizar fallos.",
   ],
 
   skillGroups: [
     {
       title: "Automatización de pruebas",
-      skills: ["Playwright", "pytest", "Behave (BDD / Gherkin)", "Allure", "Pruebas de API (requests, Postman)"],
+      skills: ["Playwright", "pytest", "Behave (BDD / Gherkin)", "Allure", "Pruebas UI, API e integración (requests, Postman, pgTAP)"],
     },
     {
       title: "Gestión de pruebas",
-      skills: ["Jira", "Xray", "Diseño de casos de prueba", "Smoke / Sanity / Regresión / UAT", "Code review", "Análisis de pruebas flaky"],
+      skills: ["Jira", "Xray", "Criterios de aceptación y casos de prueba", "Datos y ambientes de prueba", "Smoke / Sanity / Regresión / UAT", "Análisis de causa raíz (pruebas flaky)", "Code review"],
     },
     {
       title: "CI/CD y nube",
