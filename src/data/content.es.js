@@ -2,8 +2,8 @@
 
 const es = {
   meta: {
-    title: "Juan Macias — QA Automation Engineer",
-    description: "QA Automation Engineer / SDET: automatización E2E con Playwright, controles de calidad en CI/CD y reportes con Allure. También desarrollo en Python (FastAPI) y React (Next.js).",
+    title: "Juan Macias — Software Developer in Test (SDET)",
+    description: "SDET / QA Automation & Frontend Engineer: automatización E2E con Playwright, CI/CD con GitHub Actions, reportes Allure y desarrollo de frontend y backend con React, Next.js y FastAPI.",
   },
 
   ui: {
@@ -29,8 +29,8 @@ const es = {
     ciTests: "pruebas E2E",
     ciLink: "Ver el panel de calidad",
     skills: "Habilidades",
-    projectsLead: "Casos de estudio de QA: el problema, la solución, las pruebas y el resultado.",
-    projectsCta: "Ver proyectos de QA",
+    projectsLead: "Proyectos de desarrollo y calidad: código de producto, automatización, CI/CD y resultados.",
+    projectsCta: "Ver proyectos de desarrollo y QA",
     caseStudy: { problem: "Problema", solution: "Solución", howItWorks: "Cómo funciona", result: "Resultado" },
     technologies: "Tecnologías",
     demo: "Demo",
@@ -42,7 +42,7 @@ const es = {
     noPublicLinks: "Sin enlaces públicos por ahora",
     pipelineLabel: (n, titles) => `Flujo del pipeline en ${n} pasos: ${titles}.`,
     step: "Paso",
-    contactLead: "Estoy buscando nuevas oportunidades como QA Automation Engineer o SDET. Si mi perfil encaja con tu equipo, escríbeme y te respondo pronto.",
+    contactLead: "Estoy buscando oportunidades en SDET, automatización de QA y desarrollo frontend. Si mi perfil encaja con tu equipo, escríbeme y te respondo pronto.",
     form: {
       name: "Nombre",
       email: "Correo",
@@ -70,23 +70,23 @@ const es = {
 
   hero: {
     availability: "Disponible para nuevas oportunidades",
-    role: "QA Automation Engineer / SDET",
-    tagline: "Pruebas automatizadas, controles de calidad en CI/CD y reportes claros, para desplegar sin sorpresas.",
+    role: "Software Developer in Test (SDET)",
+    tagline: "Desarrollo software y automatización E2E con Playwright; integro pruebas en CI/CD y creo reportes claros para entregar cambios confiables.",
     studies: "Estudiante de Ingeniería en Desarrollo de Software.",
     workMode: "Monterrey, México · Remoto o híbrido",
   },
 
   summary: [
-    { label: "Último rol", value: "QA Automation Engineer en Gencise.ai" },
-    { label: "Experiencia", value: "2 años como QA Automation Engineer / SDET" },
-    { label: "Enfoque", value: "Automatización E2E, CI/CD y desarrollo full-stack" },
+    { label: "Último rol", value: "Software Developer in Test (SDET) en Gencise AI" },
+    { label: "Experiencia", value: "SDET, automatización de QA y desarrollo de software" },
+    { label: "Enfoque", value: "Playwright, CI/CD, React y desarrollo frontend/backend" },
     { label: "Formación", value: "Ing. en Desarrollo de Software" },
     { label: "Idiomas", value: "Español nativo · Inglés B1" },
   ],
 
   experience: [
     {
-      role: "QA Analyst / SDET",
+      role: "Software Developer in Test (SDET)",
       company: "Gencise AI",
       period: "Febrero 2026 – Diciembre 2026 · 11 meses · insurtech de EE. UU., remoto",
       stats: [
@@ -149,7 +149,7 @@ const es = {
   ],
 
   about: [
-    "Soy QA Automation Engineer / SDET con 2 años de experiencia en QA y pruebas de software manuales y automatizadas. Mi trabajo es encontrar lo que se escapa: pruebas que pasan cuando no deberían, reportes que no dicen dónde falló algo y evidencia que se pierde en el camino.",
+    "Soy ingeniero de software enfocado en calidad, automatización y desarrollo, con experiencia como SDET. Construyo pruebas E2E, integro validaciones en CI/CD y desarrollo funcionalidades y correcciones frontend/backend con React, Next.js y FastAPI.",
     "Además de pruebas, escribo código de producción: backends en Python (FastAPI) y frontends en TypeScript y React (Next.js). Entender cómo se construye lo que pruebo me ayuda a diseñar mejores casos y a corregir lo que encuentro. Uso agentes de IA (Claude Code y Codex) para diseñar casos de prueba, escribir la automatización y analizar fallos.",
   ],
 

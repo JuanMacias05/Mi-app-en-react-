@@ -2,8 +2,8 @@
 
 const en = {
   meta: {
-    title: "Juan Macias — QA Automation Engineer",
-    description: "QA Automation Engineer / SDET: E2E automation with Playwright, CI/CD quality gates and Allure reporting. Also builds Python (FastAPI) and React (Next.js) features.",
+    title: "Juan Macias — Software Developer in Test (SDET)",
+    description: "SDET / QA Automation & Frontend Engineer: Playwright E2E automation, GitHub Actions CI/CD, Allure reporting, and frontend/backend development with React, Next.js, and FastAPI.",
   },
 
   ui: {
@@ -29,8 +29,8 @@ const en = {
     ciTests: "E2E tests",
     ciLink: "See the quality dashboard",
     skills: "Skills",
-    projectsLead: "QA case studies: the problem, the solution, the testing, and the result.",
-    projectsCta: "See QA projects",
+    projectsLead: "Development and quality projects: product code, automation, CI/CD, and results.",
+    projectsCta: "See development and QA projects",
     caseStudy: { problem: "Problem", solution: "Solution", howItWorks: "How it works", result: "Result" },
     technologies: "Technologies",
     demo: "Demo",
@@ -42,7 +42,7 @@ const en = {
     noPublicLinks: "No public links yet",
     pipelineLabel: (n, titles) => `Pipeline flow in ${n} steps: ${titles}.`,
     step: "Step",
-    contactLead: "I'm looking for new opportunities as a QA Automation Engineer or SDET. If my profile fits your team, write to me and I'll get back to you soon.",
+    contactLead: "I'm looking for opportunities in SDET, QA automation, and frontend development. If my profile fits your team, write to me and I'll get back to you soon.",
     form: {
       name: "Name",
       email: "Email",
@@ -70,23 +70,23 @@ const en = {
 
   hero: {
     availability: "Open to new opportunities",
-    role: "QA Automation Engineer / SDET",
-    tagline: "Automated tests, CI/CD quality gates and clear reports, so deployments hold no surprises.",
+    role: "Software Developer in Test (SDET)",
+    tagline: "I build software and Playwright E2E automation, integrate tests into CI/CD, and create clear reports for reliable releases.",
     studies: "Software Development Engineering student.",
     workMode: "Monterrey, Mexico · Remote or hybrid",
   },
 
   summary: [
-    { label: "Latest role", value: "QA Automation Engineer at Gencise.ai" },
-    { label: "Experience", value: "2 years as a QA Automation Engineer / SDET" },
-    { label: "Focus", value: "E2E automation, CI/CD and full-stack development" },
+    { label: "Latest role", value: "Software Developer in Test (SDET) at Gencise AI" },
+    { label: "Experience", value: "SDET, QA automation, and software development" },
+    { label: "Focus", value: "Playwright, CI/CD, React, and frontend/backend development" },
     { label: "Education", value: "Software Development Engineering" },
     { label: "Languages", value: "Native Spanish · English B1" },
   ],
 
   experience: [
     {
-      role: "QA Analyst / SDET",
+      role: "Software Developer in Test (SDET)",
       company: "Gencise AI",
       period: "February 2026 – December 2026 · 11 months · US insurtech, remote",
       stats: [
@@ -149,7 +149,7 @@ const en = {
   ],
 
   about: [
-    "I'm a QA Automation Engineer / SDET with 2 years of QA experience in manual and automated software testing. My job is to find what slips through: tests that pass when they shouldn't, reports that don't say where something failed, evidence that gets lost along the way.",
+    "I'm a software engineer focused on quality, automation, and development, with experience as an SDET. I build E2E tests, integrate quality checks into CI/CD, and develop frontend/backend features and fixes with React, Next.js, and FastAPI.",
     "I write production code as well as tests: Python (FastAPI) backends and TypeScript/React (Next.js) frontends. Knowing how the things I test are built helps me design better cases and fix what I find. I use AI coding agents (Claude Code and Codex) to design test cases, write automation and triage failures.",
   ],
 

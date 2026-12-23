@@ -26,19 +26,19 @@ export const cvEs = {
   archivo: "public/cv-juan-macias.pdf",
   titulo: "Juan Carlos Macías · CV",
   nombre: "Juan Carlos Macías",
-  puesto: "QA Automation Engineer / SDET",
+  puesto: "Software Developer in Test (SDET)",
   contacto,
   secciones: [
     {
       titulo: "Perfil profesional",
       parrafo:
-        "QA Automation Engineer / SDET con 2 años de experiencia en pruebas manuales y automatizadas. Construí automatización E2E para 6 productos, integré controles de calidad en CI/CD y desarrollé reportes de pruebas. Trabajo con Python, Playwright, pytest, Jira/Xray, AWS y Kubernetes; también contribuyo código de producto con React/Next.js y FastAPI.",
+        "Ingeniero de software enfocado en calidad, automatización y desarrollo, con experiencia como SDET. Construyo automatización E2E con Playwright y Python, integro pruebas en CI/CD con GitHub Actions, desarrollo reportes con Allure y corrijo y entrego funcionalidades frontend/backend con React, Next.js, TypeScript, FastAPI y PostgreSQL. Mis proyectos personales en React y Next.js incluyen pruebas automatizadas en CI.",
     },
     {
       titulo: "Experiencia profesional",
       puestos: [
         {
-          titulo: "QA Analyst / SDET, Gencise AI (insurtech de EE. UU., remoto)",
+          titulo: "Software Developer in Test (SDET), Gencise AI (insurtech de EE. UU., remoto)",
           fechas: "Febrero 2026 – Diciembre 2026 · 11 meses",
           destacado: "Contribuí a 218 PRs integrados en 17 repositorios · revisé más de 200 PRs · automatización en 6 productos",
           grupos: [
@@ -131,19 +131,19 @@ export const cvEn = {
   archivo: "public/cv-juan-macias-en.pdf",
   titulo: "Juan Carlos Macías · CV",
   nombre: "Juan Carlos Macías",
-  puesto: "QA Automation Engineer / SDET",
+  puesto: "Software Developer in Test (SDET)",
   contacto,
   secciones: [
     {
       titulo: "Professional Summary",
       parrafo:
-        "QA Automation Engineer / SDET with 2 years of experience in manual and automated testing. Built E2E automation for six products, added CI/CD quality gates, and developed test reporting. Hands-on with Python, Playwright, pytest, Jira/Xray, AWS, and Kubernetes, with product code contributions in React/Next.js and FastAPI.",
+        "Software engineer focused on quality, automation, and development, with experience as an SDET. Build E2E automation with Playwright and Python, integrate tests into CI/CD with GitHub Actions, develop Allure reporting, and ship frontend/backend features and fixes with React, Next.js, TypeScript, FastAPI, and PostgreSQL. Personal React and Next.js projects include automated CI testing.",
     },
     {
       titulo: "Experience",
       puestos: [
         {
-          titulo: "QA Analyst / SDET, Gencise AI (US insurtech, remote)",
+          titulo: "Software Developer in Test (SDET), Gencise AI (US insurtech, remote)",
           fechas: "February 2026 – December 2026 · 11 months",
           destacado: "Contributed to 218 merged PRs across 17 repositories · reviewed 200+ PRs · automated tests on 6 products",
           grupos: [
